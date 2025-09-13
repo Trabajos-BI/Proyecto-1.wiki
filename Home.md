@@ -63,7 +63,7 @@ Cada integrante del grupo asumió un rol definido (líder de proyecto, líder de
          * Muestras de resultados con respecto a cada modelo dado.
  
 * **Santiago Gomez**
-    * **Horas trabajadas:** 4 horas y media.
+    * **Horas trabajadas:** 6 horas y media.
     * **Algoritmo trabajado:** Red neuronal de clasificación usando el alroitmo Softmax.
     * **Retos encontrados:**
         * Entendimiento de spaCY para el manejo correcto de datos, tokenización, eliminación de palabras innecesarias y lematización de datos.
