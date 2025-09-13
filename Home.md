@@ -70,8 +70,7 @@ Cada integrante del grupo asumió un rol definido (líder de proyecto, líder de
         * SpaCY: Se entendieron los conceptos básicos de los temas mencionados, ademas de entender el funcionamiento de las diferentes caracteristicas de la libreria con ayuda de LLMS.
         * Graficas: Se usó la documentacion en el proceso de creación de los plots, además de consultar los notebooks brindados en clase para obtener fuentes de codigo de estos de forma confiable.
         * Resultados: Se realizó una busqueda gridi de los mejores hiperparemetros para el modelo, una vez encontrados estos se aplicaron en el modelo y se comento la parte de su busqueda.
-
-## Uso de LLMS
+### Uso de LLMS
 * Ayuda a mejorar la redacción de la wiki, además de la redacción del canvas, cabe recalcar que los textos de forma inicial no fueron generados a travez de esta.
 * Entendimiento y explicación de errores al momento de hacer codigo.
 * Explicación y validación de scripts para el entendimiento de spaCY.
