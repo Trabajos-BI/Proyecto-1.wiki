@@ -49,9 +49,13 @@ Cada integrante del grupo asumió un rol definido (líder de proyecto, líder de
 ### Horas por integrante, retos encontrados y formas de resolución
 
  * **Johan Suarez**
-      * **Horas trabajasdas:**
-      * **Algoritmo trabajado:**
+      * **Horas trabajadas:** 5 horas y media
+      * **Algoritmo trabajado:** SVM lineal (LinearSVC).
       * **Retos enfrentados:**
+         * Integrar el modelo sin repetir la limpieza ya hecha en el notebook.
+         * Definir un protocolo de validación claro: separación 70/10/20 (train/valid/test) y comparación con el flujo 80/20 con CV interna..
+         * Construcción de métricas y visualizaciones completas.
+         * Extraer top términos por clase a partir de los coeficientes del SVM.
    
 * **Sebastian Martinez**
      * **Horas trabajadas:** 6 horas
