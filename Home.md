@@ -54,7 +54,7 @@ Cada integrante del grupo asumió un rol definido (líder de proyecto, líder de
       * **Retos enfrentados:**
    
 * **Sebastian Martinez**
-     * **Horas trabajadas:** 4 horas y media
+     * **Horas trabajadas:** 6 horas
      * **Algoritmo trabajado:** KNN usando distintos de metricas y distancia de vecinos.
      * **Retos encontrados:**
          * Uso correcto de librerias como sklearn o pandas para manejar datos y hacer modelos que sirvan para el objetivo buscado.
