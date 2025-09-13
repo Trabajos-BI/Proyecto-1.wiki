@@ -77,9 +77,9 @@ Cada integrante del grupo asumió un rol definido (líder de proyecto, líder de
 
 ## Repartición de puntos y aspectos a mejorar
 
-**Sebastian Martinez:** 33
-**Santiago Gomez:** 33
-**Johan Suarez:** 34
+* **Sebastian Martinez:** 33
+* **Santiago Gomez:** 33
+* **Johan Suarez:** 34
 
 ## Aspectos a mejorar
 
