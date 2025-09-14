@@ -1,6 +1,9 @@
 ## Documentación del proceso de aprendizaje automatico.
 [CanvasML v1.2.1 Final.docx](https://github.com/user-attachments/files/22310077/CanvasML.v1.2.1.Final.docx)
 
+## Código con la implementación de los algoritmos
+[Cuaderno .ipynb](https://github.com/Trabajos-BI/Proyecto-1.git)
+
 ## Descripción de roles y tareas realizadas
 
 Cada integrante del grupo asumió un rol definido (líder de proyecto, líder de negocio, líder de datos y líder de analítica), lo cual permitió distribuir responsabilidades de manera clara.
