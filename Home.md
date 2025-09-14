@@ -4,6 +4,9 @@
 ## Código con la implementación de los algoritmos
 [Cuaderno .ipynb](https://github.com/Trabajos-BI/Proyecto-1/blob/main/Modelo.ipynb)
 
+## Video con la explicación de la implementación y los resultados
+[Video](https://www.youtube.com/watch?v=mNu_i-akAj4)
+
 ## Descripción de roles y tareas realizadas
 
 Cada integrante del grupo asumió un rol definido (líder de proyecto, líder de negocio, líder de datos y líder de analítica), lo cual permitió distribuir responsabilidades de manera clara.
